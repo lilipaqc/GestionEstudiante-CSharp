@@ -1,0 +1,15 @@
+C:\Users\USER\OneDrive\Documentos\C# Projects\GestionEstudiante\obj\Debug\net10.0\GestionEstudiante.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\OneDrive\Documentos\C# Projects\GestionEstudiante\obj\Debug\net10.0\GestionEstudiante.AssemblyInfoInputs.cache
+C:\Users\USER\OneDrive\Documentos\C# Projects\GestionEstudiante\obj\Debug\net10.0\GestionEstudiante.AssemblyInfo.cs
+C:\Users\USER\OneDrive\Documentos\C# Projects\GestionEstudiante\obj\Debug\net10.0\GestionEstudiante.csproj.CoreCompileInputs.cache
+C:\Users\USER\OneDrive\Documentos\C# Projects\GestionEstudiante\obj\Debug\net10.0\GestionEstudiante.sourcelink.json
+C:\Users\USER\OneDrive\Documentos\C# Projects\GestionEstudiante\bin\Debug\net10.0\GestionEstudiante.exe
+C:\Users\USER\OneDrive\Documentos\C# Projects\GestionEstudiante\bin\Debug\net10.0\GestionEstudiante.deps.json
+C:\Users\USER\OneDrive\Documentos\C# Projects\GestionEstudiante\bin\Debug\net10.0\GestionEstudiante.runtimeconfig.json
+C:\Users\USER\OneDrive\Documentos\C# Projects\GestionEstudiante\bin\Debug\net10.0\GestionEstudiante.dll
+C:\Users\USER\OneDrive\Documentos\C# Projects\GestionEstudiante\bin\Debug\net10.0\GestionEstudiante.pdb
+C:\Users\USER\OneDrive\Documentos\C# Projects\GestionEstudiante\obj\Debug\net10.0\GestionEstudiante.dll
+C:\Users\USER\OneDrive\Documentos\C# Projects\GestionEstudiante\obj\Debug\net10.0\refint\GestionEstudiante.dll
+C:\Users\USER\OneDrive\Documentos\C# Projects\GestionEstudiante\obj\Debug\net10.0\GestionEstudiante.pdb
+C:\Users\USER\OneDrive\Documentos\C# Projects\GestionEstudiante\obj\Debug\net10.0\GestionEstudiante.genruntimeconfig.cache
+C:\Users\USER\OneDrive\Documentos\C# Projects\GestionEstudiante\obj\Debug\net10.0\ref\GestionEstudiante.dll
